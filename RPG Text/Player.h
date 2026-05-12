@@ -54,13 +54,8 @@ public:
 		return defense;
 	}
 
-	void printplayerstatus() // 반환값:void 함수이름:printplayerstatus // 멤버 함수
-	{
-		cout <<"------------------------------------" << endl;
-		cout << "Name: " << name << " | Job: " << job << " | Lv: " << level << endl;
-		cout << "HP: " << hp << " | MP: " << mp << " | Attack: " << power << " | Defense: " << defense << endl;
-		cout << "------------------------------------" << endl;
-	}
+	void printplayerstatus(); // 반환값:void 함수이름:printplayerstatus // 멤버 함수
+	
 
 	virtual ~Player() {} // 가상 소멸자 -> 부모 클래스를 포인터로 사용할 경우 소멸자는 반드시 virtual로 만든다
 };

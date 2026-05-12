@@ -1,2 +1,21 @@
 ﻿  Main.cpp
-  RPG Text.vcxproj -> D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\x64\Debug\RPG Text.exe
+  Monster.cpp
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Main.cpp(220,26): error C2661: 'Monster::Monster': no overloaded function takes 6 arguments
+      D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Main.cpp(220,26):
+      while trying to match the argument list '(const char [6], int, int, int, const char [12], int)'
+  
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Main.cpp(227,26): error C2661: 'Monster::Monster': no overloaded function takes 6 arguments
+      D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Main.cpp(227,26):
+      while trying to match the argument list '(const char [7], int, int, int, const char [15], int)'
+  
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(9,10): error C2511: 'Monster::Monster(std::string,int,int,int,std::string,int)': overloaded member function not found in 'Monster'
+      D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.h(9,7):
+      see declaration of 'Monster'
+  
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(11,2): error C2671: 'Monster::{ctor}': static member functions do not have 'this' pointers
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(12,2): error C2671: 'Monster::{ctor}': static member functions do not have 'this' pointers
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(13,2): error C2671: 'Monster::{ctor}': static member functions do not have 'this' pointers
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(14,2): error C2671: 'Monster::{ctor}': static member functions do not have 'this' pointers
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(16,2): error C2671: 'Monster::{ctor}': static member functions do not have 'this' pointers
+D:\C++ RPG\RPG TEXT PROJECT\RPG TEXT\RPG Text\RPG Text\Monster.cpp(17,2): error C2671: 'Monster::{ctor}': static member functions do not have 'this' pointers
+  Generating Code...

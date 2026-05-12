@@ -18,18 +18,10 @@ private: // private이기에 메인함수에서 사용하기 위해서는 Getter를 이용해야한다
 	int dropItemPrice;
 
 public: // private: 외부 접근 금지 / public: 외부 사용 가능
-	Monster(string name, int hp, int power, int defense, string dropItemName, int dropItemPrice)
-	{
-		this->name = name;
-		this->hp = hp;
-		this->power = power;
-		this->defense = defense;
 
-		this->dropItemName = dropItemName;
-		this->dropItemPrice = dropItemPrice;
+	Monster(string name, int hp, int power, int defense, string dropItemName, int dropItemPrice);
 	
-	}
-
+	
 	void attack(Player* player);
 
 	string getName() // Class -> 메인 함수에서 사용하기위해 필요한 getter 함수 

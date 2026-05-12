@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Battle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Battle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{FF4F9836-486D-4962-9BF8-8A98E8571625}|RPG Text\\RPG Text.vcxproj|solutionrelative:RPG Text\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -21,25 +33,39 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "DockedWidth": 284,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Player.h",
               "DocumentMoniker": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.h",
               "RelativeDocumentMoniker": "RPG Text\\Player.h",
               "ToolTip": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.h",
               "RelativeToolTip": "RPG Text\\Player.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-05-04T10:51:14.486Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Monster.h",
+              "DocumentMoniker": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Monster.h",
+              "RelativeDocumentMoniker": "RPG Text\\Monster.h",
+              "ToolTip": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Monster.h",
+              "RelativeToolTip": "RPG Text\\Monster.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-12T01:26:09.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Battle.h",
               "DocumentMoniker": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Battle.h",
               "RelativeDocumentMoniker": "RPG Text\\Battle.h",
@@ -47,19 +73,52 @@
               "RelativeToolTip": "RPG Text\\Battle.h",
               "ViewState": "AgIAADkAAAAAAAAAAAAAAFsAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-11T02:19:02.492Z"
+              "WhenOpened": "2026-05-11T02:19:02.492Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Main.cpp",
               "DocumentMoniker": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Main.cpp",
               "RelativeDocumentMoniker": "RPG Text\\Main.cpp",
               "ToolTip": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Main.cpp",
               "RelativeToolTip": "RPG Text\\Main.cpp",
-              "ViewState": "AgIAAOcAAAAAAAAAAAAuwPwAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAANMAAAAAAAAAAAAswPwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-05-04T01:41:48.034Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 316,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Monster.cpp",
+              "DocumentMoniker": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Monster.cpp",
+              "RelativeDocumentMoniker": "RPG Text\\Monster.cpp",
+              "ToolTip": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Monster.cpp",
+              "RelativeToolTip": "RPG Text\\Monster.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T01:25:31.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.cpp",
+              "RelativeDocumentMoniker": "RPG Text\\Player.cpp",
+              "ToolTip": "D:\\C\u002B\u002B RPG\\RPG TEXT PROJECT\\RPG TEXT\\RPG Text\\RPG Text\\Player.cpp",
+              "RelativeToolTip": "RPG Text\\Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-12T01:25:54.679Z",
               "EditorCaption": ""
             }
           ]
